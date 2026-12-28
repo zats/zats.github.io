@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shmodcast support</title>
+<meta name="description" content="Help with Shmodcast, the podcast player for iPhone.">
+<link rel="icon" href="/favicon.svg">
+<style>
+:root{--bg:#fff;--fg:#111;--soft:#6b6b73;--line:#e6e6ea;--a:#ee4f43;--b:#7e2a25;--h1:#fff;--h2:#9c9ca6}
+@media (prefers-color-scheme:dark){:root{--bg:#111114;--fg:#f2f2f4;--soft:#9a9aa3;--line:#2a2a30;--h1:#2b2832;--h2:#8f8c99}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 20px 80px}
+header.site{max-width:680px;margin:0 auto;padding:22px 20px 0;font-weight:700}
+a{color:inherit}h1{font-size:34px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+h2{font-size:20px;margin:40px 0 8px;letter-spacing:-.01em}p{margin:0 0 14px}ul{margin:0 0 14px;padding-left:22px}li{margin:0 0 6px}
+.lede{font-size:20px;color:var(--soft);margin:0 0 28px}.soft{color:var(--soft)}
+.strip{display:block;width:100%;height:auto;margin:6px 0 30px}
+nav.links{margin:34px 0 0;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px}
+footer{max-width:680px;margin:0 auto;padding:0 20px 48px;color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="site"><a href="/" style="text-decoration:none">Sash Zats</a></header>
+<main>
+<h1>Shmodcast support</h1>
+<p class="lede">Answers to what comes up most, and where to write.</p>
+<h2>How do I add a show?</h2>
+<p>Tap the search button at the foot of the screen and type the show's name, then open it and tap Follow. A show that is not in the catalogue can be added by its feed address: paste the address into search. A whole library comes in through an OPML file: Import OPML, in the Library's menu.</p>
+<h2>How do I add a private or paid feed?</h2>
+<p>Paste the feed's address into search. If the feed asks for a name and password, the app asks you for them and keeps them in the Keychain on your iPhone.</p>
+<h2>Why is the first transcript slow?</h2>
+<p>Transcripts are written on your iPhone. The first time, the app fetches its speech models, about 500 MB, and it does that over Wi-Fi only. On cellular it waits. After that a half-hour episode takes a few minutes. The line under the episode's strip says what the app is doing.</p>
+<h2>I see no sponsor reads, and no chapters of the app's own</h2>
+<p>Both are worked out on the device with Apple Intelligence, so they need an iPhone that has it, with Apple Intelligence turned on. Chapters that the publisher provides show on every iPhone.</p>
+<h2>The app skipped something I wanted to hear</h2>
+<p>When a sponsor read is skipped, a button to go back stays on screen for a few seconds. In Settings you can change skipping to "offer a skip", or turn it off.</p>
+<h2>Where is my data?</h2>
+<p>On your iPhone, and nowhere else. There is no account. Removing the app removes its library, its downloads and its transcripts. To take your shows elsewhere, use Export OPML in the Library's menu. More in the <a href="/apps/shmodcast/privacy/">privacy policy</a>.</p>
+<h2>What does it need?</h2>
+<p>An iPhone with iOS 27.</p>
+<h2>Something else</h2>
+<p>Write to Sash Zats, who makes the app: on X at <a href="https://twitter.com/zats">@zats</a>, or on GitHub at <a href="https://github.com/zats">zats</a>. Say which iPhone and which version of the app you have; the version is at the foot of Settings.</p>
+<nav class="links"><a href="/apps/shmodcast/">Shmodcast</a><a href="/apps/shmodcast/support/" aria-current="page">Support</a><a href="/apps/shmodcast/privacy/">Privacy</a></nav>
+</main>
+<footer>&copy; 2026 Sash Zats</footer>
+</body>
+</html>
