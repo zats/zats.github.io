@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shmault support</title>
+<meta name="description" content="Help with Shmault, the app for passports, cards and passwords.">
+<link rel="icon" href="/favicon.svg">
+<style>
+:root{--bg:#fff;--fg:#111;--soft:#6b6b73;--line:#e6e6ea}
+@media (prefers-color-scheme:dark){:root{--bg:#111114;--fg:#f2f2f4;--soft:#9a9aa3;--line:#2a2a30}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 20px 80px}
+header.site{max-width:680px;margin:0 auto;padding:22px 20px 0;font-weight:700}
+a{color:inherit}h1{font-size:34px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+h2{font-size:20px;margin:40px 0 8px;letter-spacing:-.01em}p{margin:0 0 14px}ul{margin:0 0 14px;padding-left:22px}li{margin:0 0 6px}
+.lede{font-size:20px;color:var(--soft);margin:0 0 28px}.soft{color:var(--soft)}
+.icon{display:block;width:96px;height:96px;border-radius:22px;margin:0 0 22px}
+nav.links{margin:34px 0 0;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px}
+footer{max-width:680px;margin:0 auto;padding:0 20px 48px;color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="site"><a href="/" style="text-decoration:none">Sash Zats</a></header>
+<main>
+<h1>Shmault support</h1>
+<p class="lede">Answers to what comes up most, and where to write.</p>
+<h2>How do I add a passport?</h2>
+<p>Tap +, then Passport. Hold the passport's photo page in front of the camera. Then, on an iPhone, rest the top of the phone on the inside of the back cover to read the chip. The chip is optional: tap Skip the chip to go on without it. Everything can also be typed: Type it in instead.</p>
+<h2>How do I add a driver's license or a card?</h2>
+<p>Tap +, then Driver's license or Payment card, and show it to the camera. For a license, the front first and then the back. The barcode on the back is read on licenses from the United States and Canada; for others, check the details and fill in what is missing.</p>
+<h2>How do I fill in a password in Safari or another app?</h2>
+<p>Turn Shmault on once: in the Settings app, General, AutoFill &amp; Passwords. After that it is offered above the keyboard for passwords, passkeys and one-time codes.</p>
+<h2>How do I fill in a passport number, a member number or a card?</h2>
+<p>Hold the text field, tap AutoFill, then Passwords, and pick the item and the value.</p>
+<h2>How do my other devices get the vault?</h2>
+<p>Sync is in Settings, under iCloud. Devices signed in to the same Apple Account with iCloud Keychain on get the key by themselves. A device without iCloud Keychain asks for the recovery key: Settings, Encryption, Recovery key. Print it or write it down.</p>
+<h2>I lost the recovery key</h2>
+<p>On a device that still opens the vault: Settings, Encryption, Make a new key. If no device opens the vault and the recovery key is gone, nobody can open it, and that includes us. That is what end-to-end encryption means.</p>
+<h2>How do I bring my passwords from another app?</h2>
+<p>Settings, Import from another app, and choose the app: the steps for it are shown. Passkeys and one-time codes come along with their logins. The other app has to support export on iOS 26.</p>
+<h2>Where is my data?</h2>
+<p>On your devices, encrypted, and in your own iCloud if Sync is on, encrypted with a key that only your devices have. More in the <a href="/apps/shmault/privacy/">privacy policy</a>.</p>
+<h2>What does it need?</h2>
+<p>An iPhone or iPad with iOS 26, or a Mac with macOS 26. Reading a passport's chip needs an iPhone.</p>
+<h2>Something else</h2>
+<p>Write to Sash Zats, who makes the app: on X at <a href="https://twitter.com/zats">@zats</a>, or on GitHub at <a href="https://github.com/zats">zats</a>. Say which device and which version of the app you have; the version is at the foot of Settings. Never send a password or a recovery key.</p>
+<nav class="links"><a href="/apps/shmault/">Shmault</a><a href="/apps/shmault/support/" aria-current="page">Support</a><a href="/apps/shmault/privacy/">Privacy</a></nav>
+</main>
+<footer>&copy; 2026 Sash Zats</footer>
+</body>
+</html>
